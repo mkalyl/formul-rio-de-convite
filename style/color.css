@@ -1,0 +1,51 @@
+.color {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.color.blue {
+  background: var(--brand-light);
+}
+
+.color.purple {
+  background: var(--accent-purple);
+}
+
+.color.fuchsia {
+  background: var(--accent-fuchsia);
+}
+
+.color.pink {
+  background: var(--accent-pink);
+}
+
+.color.red {
+  background: var(--feedback-danger);
+}
+
+.color.orange {
+  background: var(--accent-orange);
+}
+
+.color.yellow {
+  background: var(--accent-yellow);
+}
+
+.color.lime {
+  background: var(--accent-lime);
+}
+
+.color.green {
+  background: var(--accent-green);
+}
+
+.color.cyan {
+  background: var(--accent-cyan);
+}
+
+.color.navy {
+  background: var(--accent-navy);
+}
