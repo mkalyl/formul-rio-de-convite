@@ -1,0 +1,13 @@
+:root {
+  --font-logo: 'Leckerli One', cursive;
+  --font-heading: 'Baloo 2', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  --logo: 400 2.5rem/1 var(--font-logo);
+
+  --heading-md: 700 1.75rem/1.2 var(--font-heading);
+  --heading-sm: 700 1.125rem/1.2 var(--font-heading);
+
+  --text-md: 400 1rem/1.5 var(--font-body);
+  --text-sm: 400 0.875rem/1.4 var(--font-body);
+}

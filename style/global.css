@@ -1,7 +1,24 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+img {
+  display: block;
+}
+
+body {
+  background-color: var(--shape-background);
+  color: var(--text-heading); 
+  font: var(--text-md);
+  -webkit-font-smoothing: antialiased;
 }
 
 :root {

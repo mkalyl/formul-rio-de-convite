@@ -1,0 +1,160 @@
+form {
+  max-width: 640px;
+  margin: auto;
+}
+
+/* TÍTULOS */
+h2 {
+  font: var(--heading-md);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font: var(--heading-sm);
+  color: var(--text-heading);
+  margin-bottom: 1.5rem;
+}
+
+/* INPUTS */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font: var(--text-sm);
+}
+
+input,
+textarea {
+  background: transparent;
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  padding: 0.75rem;
+
+  color: var(--text-body);
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--brand-mid);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--input-placeholder);
+}
+
+/* ROW */
+.row {
+  display: flex;
+  gap: 1rem;
+}
+
+.row .input-group {
+  flex: 1;
+}
+
+/* RADIO */
+.radio-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  background: var(--shape-button);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.radio-group input {
+  display: none;
+}
+
+/* CORES */
+.color-options {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.color {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+/* THEMES */
+.themes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.theme {
+  background: var(--shape-button);
+  border-radius: 8px;
+  padding: 0.5rem;
+
+  text-align: center;
+  cursor: pointer;
+}
+
+.theme img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* UPLOAD */
+.upload {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* CHECKBOX */
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* BOTÃO */
+.submit-btn {
+  width: 100%;
+  margin-top: 2rem;
+
+  background: var(--brand-mid);
+  color: white;
+
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+
+  font: var(--text-md);
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: var(--brand-dark);
+}
