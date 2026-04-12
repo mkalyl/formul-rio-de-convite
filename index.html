@@ -10,14 +10,15 @@
   <title>Formulário de Convite</title>
   <link rel="stylesheet" href="style/index.css">
 </head>
+
 <body>
 
   <div class="container">
 
-    <!-- LADO ESQUERDO -->
+    <!-- SIDEBAR -->
     <aside class="sidebar">
       <div class="logo">
-        <img src="assets/icons/logo.svg"  class="logo-icon" alt="Logo Festivite">
+        <img src="assets/icons/logo.svg" class="logo-icon" alt="Logo Festivite">
         <h1>Festivite</h1>
         <p>Crie um convite digital para o seu evento.</p>
       </div>
@@ -25,7 +26,7 @@
       <img src="assets/images/Background.png" alt="Bolo com vela">
     </aside>
 
-    <!-- LADO DIREITO -->
+    <!-- CONTEÚDO -->
     <main class="content">
       <form>
 
@@ -60,13 +61,13 @@
               <label>Tipo</label>
 
               <div class="radio-group">
-                <label>
+                <label for="presencial">
                   <input type="radio" name="type" id="presencial">
                   <img src="assets/icons/building-2.svg" alt="">
                   Presencial
                 </label>
 
-                <label>
+                <label for="online">
                   <input type="radio" name="type" id="online">
                   <img src="assets/icons/video.svg" alt="">
                   Online
@@ -93,121 +94,78 @@
             Personalização
           </h3>
 
+          <!-- CORES -->
           <div class="input-group">
             <label>Cor principal</label>
 
             <div class="color-options">
-              <button type="button" class="color blue"></button>
-              <button type="button" class="color purple"></button>
-              <button type="button" class="color fuchsia"></button>
-              <button type="button" class="color pink"></button>
-              <button type="button" class="color red"></button>
-              <button type="button" class="color orange"></button>
-              <button type="button" class="color yellow"></button>
-              <button type="button" class="color lime"></button>
-              <button type="button" class="color green"></button>
-              <button type="button" class="color cyan"></button>
-              <button type="button" class="color navy"></button>
+              <label class="color-option"><input type="radio" name="color"><span class="color blue"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color purple"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color fuchsia"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color pink"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color red"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color orange"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color yellow"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color lime"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color green"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color cyan"></span></label>
+              <label class="color-option"><input type="radio" name="color"><span class="color navy"></span></label>
             </div>
           </div>
 
+          <!-- TEMAS -->
           <div class="input-group">
             <label>Tema do evento</label>
 
             <div class="themes">
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/aniversario.png" alt="">
-                <span>Aniversário</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/infantil.png" alt="">
-                <span>Infantil</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/formatura.png" alt="">
-                <span>Formatura</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/casamento.png" alt="">
-                <span>Casamento</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/chadebebe.png" alt="">
-                <span>Chá de bebê</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/chadepanela.png" alt="">
-                <span>Chá de panela</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/carnaval.png" alt="">
-                <span>Carnaval</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/pascoa.png" alt="">
-                <span>Páscoa</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/saojoao.png" alt="">
-                <span>São João</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/halloween.png" alt="">
-                <span>Halloween</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/natal.png" alt="">
-                <span>Natal</span>
-              </label>
-
-              <label class="theme">
-                <input type="radio" name="theme">
-                <img src="assets/images/outro.png" alt="">
-                <span>Outro</span>
-              </label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/aniversario.png"><span>Aniversário</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/infantil.png"><span>Infantil</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/formatura.png"><span>Formatura</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/casamento.png"><span>Casamento</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/chadebebe.png"><span>Chá de bebê</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/chadepanela.png"><span>Chá de panela</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/carnaval.png"><span>Carnaval</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/pascoa.png"><span>Páscoa</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/saojoao.png"><span>São João</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/halloween.png"><span>Halloween</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/natal.png"><span>Natal</span></label>
+              <label class="theme"><input type="radio" name="theme"><img src="assets/images/outro.png"><span>Outro</span></label>
             </div>
           </div>
 
-          <div class="input-group">
-            <label>Estilo</label>
+          <!-- ESTILO + UPLOAD -->
+          <div class="row">
 
-            <label class="switch">
-              <input type="checkbox">
-              <span>Escuro</span>
-            </label>
-          </div>
+            <div class="input-group">
+              <label>Estilo</label>
 
-          <div class="input-group">
-            <label>Foto de capa</label>
+              <label class="toggle">
+                <input type="checkbox">
+                <span class="slider"></span>
 
-            <div class="upload">
-              <input type="file">
-              <img src="assets/icons/upload.svg" alt="">
-              <span>Selecionar</span>
-              <p>Nenhum arquivo selecionado</p>
+                <span class="toggle-text">
+                  <span class="dark">Escuro</span>
+                  <span class="light">Claro</span>
+                </span>
+              </label>
             </div>
+
+            <div class="input-group">
+              <label>Foto de capa</label>
+
+              <div class="upload">
+                <label class="upload-button">
+                  <input type="file">
+                  <img src="assets/icons/upload.svg" alt="">
+                  <span>Selecionar</span>
+                </label>
+
+                <p class="file-name">Nenhum arquivo selecionado</p>
+              </div>
+            </div>
+
           </div>
+
         </section>
 
         <!-- CONTATO -->
@@ -240,22 +198,26 @@
         <div class="checkbox-group">
           <label>
             <input type="checkbox">
-            Li e concordo com os Termos e Condições
+            Li e concordo com os 
+            <a href="#">Termos e Condições</a> 
+            e com a 
+            <a href="#">Política de Privacidade</a>
           </label>
 
           <label>
             <input type="checkbox">
-            Aceito receber atualizações por e-mail
+            Aceito receber atualizações e promoções por e-mail
           </label>
 
           <label>
             <input type="checkbox">
-            Aceito receber atualizações por SMS
+            Aceito receber atualizações e promoções por SMS
           </label>
         </div>
 
         <!-- BOTÃO -->
         <button type="submit" class="submit-btn">
+          <img src="assets/icons/ticket.svg" alt="">
           Gerar convite
         </button>
 

@@ -1,3 +1,4 @@
+/* RESET */
 *,
 *::before,
 *::after {
@@ -7,25 +8,30 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
+/* MEDIA */
 img {
   display: block;
+  max-width: 100%;
 }
 
+/* BODY */
 body {
   background-color: var(--shape-background);
-  color: var(--text-heading); 
-  font: var(--text-md);
+  color: var(--text-body); /* melhor padrão */
+  font: var(--body-md);
   -webkit-font-smoothing: antialiased;
 }
 
+/* ROOT (DESIGN SYSTEM) */
 :root {
+  /* FONT FAMILY */
   --font-logo: 'Leckerli One', cursive;
   --font-heading: 'Baloo 2', sans-serif;
   --font-body: 'Open Sans', sans-serif;
 
+  /* TYPOGRAPHY */
   --logo: 400 2.5rem/1 var(--font-logo);
 
   --heading-md: 700 1.75rem/1.2 var(--font-heading);
@@ -35,10 +41,12 @@ body {
   --body-sm: 600 0.875rem/1.4 var(--font-body);
   --body-xs: 600 0.75rem/1.4 var(--font-body);
 
+  /* COLORS - BRAND */
   --brand-light: #59B2FF;
   --brand-mid: #3487CF;
   --brand-dark: #1D6FB6;
 
+  /* COLORS - ACCENT */
   --accent-purple: #B259FF;
   --accent-fuchsia: #FF59F9;
   --accent-pink: #FF598B;
@@ -49,17 +57,21 @@ body {
   --accent-cyan: #59FFF9;
   --accent-navy: #6A59FF;
 
+  /* FEEDBACK */
   --feedback-danger: #FF5959;
 
+  /* INPUT */
   --input-base: #1C1F21;
   --input-stroke: #363B40;
   --input-placeholder: #869198;
 
+  /* SURFACE / SHAPE */
   --shape-background: #131516;
   --shape-body: #212427;
   --shape-button: #2D3136;
   --shape-hover: #383D42;
 
+  /* TEXT */
   --text-body: #C8CDD0;
   --text-heading: #F9F9F9;
 }

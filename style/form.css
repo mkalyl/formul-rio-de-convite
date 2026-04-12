@@ -3,7 +3,6 @@ form {
   margin: auto;
 }
 
-/* TÍTULOS */
 h2 {
   font: var(--heading-md);
   text-align: center;
@@ -24,7 +23,6 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
-/* INPUTS */
 .input-group {
   display: flex;
   flex-direction: column;
@@ -57,7 +55,6 @@ textarea::placeholder {
   color: var(--input-placeholder);
 }
 
-/* ROW */
 .row {
   display: flex;
   gap: 1rem;
@@ -67,7 +64,6 @@ textarea::placeholder {
   flex: 1;
 }
 
-/* RADIO */
 .radio-group {
   display: flex;
   gap: 1rem;
@@ -85,15 +81,27 @@ textarea::placeholder {
   cursor: pointer;
 }
 
+.radio-group label:has(input:checked) {
+  background: var(--shape-hover);
+  border: 1px solid var(--brand-mid);
+}
+
+.radio-group label:hover {
+  background: var(--shape-hover);
+}
+
 .radio-group input {
   display: none;
 }
 
-/* CORES */
 .color-options {
   display: flex;
   gap: 0.5rem;
   flex-wrap: wrap;
+}
+
+.color-option input {
+  display: none;
 }
 
 .color {
@@ -101,10 +109,21 @@ textarea::placeholder {
   height: 32px;
   border-radius: 50%;
   border: 2px solid transparent;
+  display: block;
+  transition: 0.2s;
   cursor: pointer;
 }
 
-/* THEMES */
+.color-option:hover .color {
+  transform: scale(1.1);
+  border: 2px solid var(--brand-mid);
+}
+
+.color-option input:checked + .color {
+  transform: scale(1.1);
+  border: 2px solid var(--brand-mid);
+}
+
 .themes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -125,34 +144,37 @@ textarea::placeholder {
   border-radius: 6px;
 }
 
-/* UPLOAD */
 .upload {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-/* CHECKBOX */
 .checkbox-group {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
 
-/* BOTÃO */
 .submit-btn {
-  width: 100%;
-  margin-top: 2rem;
+  margin-top: 24px;
+  margin-left: auto; 
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
 
   background: var(--brand-mid);
   color: white;
 
   border: none;
-  padding: 1rem;
   border-radius: 8px;
 
-  font: var(--text-md);
+  padding: 10px 16px; 
+  font: var(--body-sm);
+
   cursor: pointer;
+  transition: 0.2s;
 }
 
 .submit-btn:hover {
